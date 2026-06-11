@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# Tfvars (may contain sensitive values)
+*.tfvars
+!*.tfvars.example
+
+# Build artifacts
+.build/
+
+# OS
+.DS_Store
+Thumbs.db

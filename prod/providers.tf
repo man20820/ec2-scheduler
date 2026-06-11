@@ -1,0 +1,20 @@
+terraform {
+  required_version = ">= 1.0"
+
+  backend "s3" {
+    bucket = "man-jakarta-tfstate"
+    key    = "ec2-scheduler/terraform.tfstate"
+    region = "ap-southeast-3"
+  }
+
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = ">= 5.0"
+    }
+  }
+}
+
+provider "aws" {
+  region = var.aws_region
+}
