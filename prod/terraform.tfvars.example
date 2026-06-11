@@ -1,0 +1,4 @@
+aws_region         = "ap-southeast-3"
+project_tag        = "test12345"
+schedule_stop_cron = "cron(0 16 * * ? *)" # 23:00 WIB (UTC+7)
+schedule_start_cron = "cron(0 2 * * ? *)"  # 09:00 WIB (UTC+7)
